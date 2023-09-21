@@ -1,0 +1,1 @@
+"Colors of Conflict" is a tactical war game designed for company-sized mission. Each mission represents a game session with various objectives that are worth Victory Points (VPs). The player who accumulates the highest number of VPs at the end of the mission is the winner.
